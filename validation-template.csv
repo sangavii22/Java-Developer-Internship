@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input, Accept valid movement data,Movement details displayed correctly,PASS,T01.png
+T02,Missing or empty input,Reject empty SKU,IllegalArgumentException: SKU cannot be empty,PASS,T02.png
+T03,Constraint violation,Reject invalid quantity,IllegalArgumentException: Quantity must be positive,PASS,T03.png
